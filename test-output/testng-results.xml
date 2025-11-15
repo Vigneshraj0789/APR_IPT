@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-23T12:00:35 IST" name="Default suite" finished-at="2025-04-23T12:01:06 IST" duration-ms="30824">
+    <groups>
+    </groups>
+    <test started-at="2025-04-23T12:00:35 IST" name="Default test" finished-at="2025-04-23T12:01:06 IST" duration-ms="30824">
+      <class name="com.testng.ExcelDataProvider">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.testng.ExcelDataProvider@49ec71f8]" started-at="2025-04-23T12:00:37 IST" name="login" data-provider="excelDataProvider" finished-at="2025-04-23T12:00:45 IST" duration-ms="8468" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.testng.ExcelDataProvider@49ec71f8]" started-at="2025-04-23T12:00:45 IST" name="login" data-provider="excelDataProvider" finished-at="2025-04-23T12:00:51 IST" duration-ms="6222" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ ]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.testng.ExcelDataProvider@49ec71f8]" started-at="2025-04-23T12:00:51 IST" name="login" data-provider="excelDataProvider" finished-at="2025-04-23T12:00:59 IST" duration-ms="7533" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:com.testng.ExcelDataProvider@49ec71f8]" started-at="2025-04-23T12:00:59 IST" name="login" data-provider="excelDataProvider" finished-at="2025-04-23T12:01:06 IST" duration-ms="7280" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ABC]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[145.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- com.testng.ExcelDataProvider -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
